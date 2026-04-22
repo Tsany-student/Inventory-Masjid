@@ -51,7 +51,7 @@ function App() {
             required
           />
           <button type="submit" className={editId ? "btn-update" : "btn-tambah"}>
-            {editId ? '⚡ Update' : '➕ Tambah'}
+            {editId ? ' Update' : '➕ Tambah'}
           </button>
         </form>
 
