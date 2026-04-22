@@ -32,7 +32,7 @@ function App() {
   return (
     <div className="container">
       <div className="card">
-        <h2 className="title">🕌 Inventory Masjid</h2>
+        <h2 className="title">Inventory Masjid</h2>
         
         <form onSubmit={handleSimpan} className="form">
           <input 
@@ -51,7 +51,7 @@ function App() {
             required
           />
           <button type="submit" className={editId ? "btn-update" : "btn-tambah"}>
-            {editId ? ' Update' : '➕ Tambah'}
+            {editId ? 'Update' : 'Tambah'}
           </button>
         </form>
 
